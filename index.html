@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- font awasome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="">
+        <div class="flex justify-between border-2 p-3.5">
+          <div class="flex">
+            
+            <img class="h-12" src="assets/logo.png" alt="" />
+            <h4 class="font-bold text-[#006747]">Emergency <br />Service</h4>
+          </div>
+          <div class="flex gap-2.5">
+            <div class="bg-[#41FF6B1A] py-3 px-6 rounded-[50px] flex gap-1.5 items-center">
+                <p class="font-bold" id="heart-count">0</p>
+              <img class="h-8" id="heart" src="assets/heart.png" alt="" />
+            </div>
+            <div class="bg-[#41FF6B1A] p-3 rounded-[50px]">
+            
+              <img class="h-8" src="assets/coin.png" alt="" />
+            </div>
+            <div class="bg-[#00A63E] p-3 rounded-[50px]">
+              <p class="h-8 text-white">copy</p>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <script>
+        document.getElementById('heart')
+        .addEventListener('click',function(event){
+            event.preventDefault()
+            const count = parseInt(document.getElementById('heart-count').innerText)
+            const updatedCount = count + 1
+            document.getElementById('heart-count')
+            .innerText = updatedCount
+        })
+    </script>
+
+
+
+    <main>
+      <!-- banner section -->
+      <div
+        class="text-center bg-gradient-to-r from-[#013223FF] via-[#006747] to-[#013223FF] py-5"
+      >
+        <img
+          class="h-23 mx-auto bg-gradient-to-br"
+          src="assets/logo.png"
+          alt=""
+        />
+        <h2 class="font-bold text-4xl text-white">
+          Emergency Service Directory
+        </h2>
+        <p class="font-semibold text-white">
+          Government Emergency Services at Your Fingertip – A Project by
+          Government of the People’s Republic of Bangladesh
+        </p>
+      </div>
+
+      <!-- card and call history section -->
+      <div class="bg-[#F5FFF6FF] p-11 flex flex-col md:flex-row gap-7">
+        <div class="grid gap-7 md:grid-cols-3 grid-cols-1">
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">National Emergency Number</h3>
+            <h5 class="text-gray-500">National Emergency</h5>
+            <p class="font-bold text-4xl mt-6">999</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">All</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- police -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/police.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Police Helpline Number</h3>
+            <h5 class="text-gray-500">Police</h5>
+            <p class="font-bold text-4xl mt-6">999</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">Police</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- fire -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/fire-service.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Fire Service Number</h3>
+            <h5 class="text-gray-500">Fire Service</h5>
+            <p class="font-bold text-4xl mt-6">999</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">Fire</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+          <!-- Ambulance Service -->
+          <div
+            class="max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="p-8">
+              <div class="flex justify-between items-center">
+                <img
+                  class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                  src="assets/ambulance.png"
+                  alt=""
+                />
+                <i class="fa-regular fa-heart"></i>
+              </div>
+              <h3 class="font-bold text-2xl">Ambulance Service</h3>
+              <h5 class="text-gray-500">Ambulance</h5>
+              <p class="font-bold text-4xl mt-6">1994-999999</p>
+
+              <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">
+                Health
+              </p>
+
+              <div>
+                <button
+                  class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+                >
+                  <i class="fa-regular fa-copy"></i>Copy
+                </button>
+                <button
+                  class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500"
+                >
+                  <i class="fa-solid fa-phone"></i>Call
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Women & Child Helpline -->
+
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Women & Child Helpline</h3>
+            <h5 class="text-gray-500">Women & Child Helpline</h5>
+            <p class="font-bold text-4xl mt-6">109</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">Help</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Anti-Corruption Helpline -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Anti-Corruption Helpline</h3>
+            <h5 class="text-gray-500">Anti-Corruption</h5>
+            <p class="font-bold text-4xl mt-6">106</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">Gov.</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Electricity Helpline -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Electricity Helpline</h3>
+            <h5 class="text-gray-500">Electricity Outage</h5>
+            <p class="font-bold text-4xl mt-6">16216</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">
+              Electricity
+            </p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Brac Helpline -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Brac Helpline</h3>
+            <h5 class="text-gray-500">Brac</h5>
+            <p class="font-bold text-4xl mt-6">16445</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">NGO</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+
+          <!-- Bangladesh Railway Helpline  -->
+          <div
+            class="p-8 max-w-[435px] max-h-[360px] bg-white rounded-xl shadow-md"
+          >
+            <div class="flex justify-between items-center">
+              <img
+                class="h-8 bg-[#FFE3E2] p-2 rounded-[8px]"
+                src="assets/emergency.png"
+                alt=""
+              />
+              <i class="fa-regular fa-heart"></i>
+            </div>
+            <h3 class="font-bold text-2xl">Bangladesh Railway Helpline</h3>
+            <h5 class="text-gray-500">Bangladesh Railway</h5>
+            <p class="font-bold text-4xl mt-6">163</p>
+
+            <p class="bg-gray-200 w-fit px-4 py-1.5 rounded-3xl mb-6">Travel</p>
+
+            <div>
+              <button
+                class="border-2 border-gray-300 py-4 w-[calc(100%/2-5px)] rounded-xl"
+              >
+                <i class="fa-regular fa-copy"></i>Copy
+              </button>
+              <button class="py-4 w-[calc(100%/2-5px)] rounded-xl bg-green-500">
+                <i class="fa-solid fa-phone"></i>Call
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- call history -->
+        <div class="max-w-[435px] min-w-90 rounded-2xl shadow-md bg-white">
+          <div class="p-6 flex justify-between items-center">
+            <p class="font-medium text-[20px]">
+              <i class="fa-regular fa-clock"></i>Call History
+            </p>
+            <button class="bg-green-600 px-9 py-3.5 rounded-4xl">Clear</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
